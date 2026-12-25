@@ -72,7 +72,7 @@
 		},
 		{
 			"name": "Want to nominate someone?",
-			"website": "{{ '/contact/' | url }}",
+			"website": "https://github.com/a11yproject/a11yproject.com/issues/new/choose",
 			"photo": "/img/logos/maintainer.png",
 			"biography": "Know of someone doing amazing accessibility work? Tell us about them!"
 		}

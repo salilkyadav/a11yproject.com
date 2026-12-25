@@ -45,7 +45,7 @@ This is a rare moment where we as a community can make a meaningful contribution
 
 With pledge matching, your money will be incredibly effective in helping move funding along. $5, $10, $25. <strong>Your pledge doesn’t have to be a lot</strong>. Every little bit adds up and helps move things forward.
 
-When you have made a pledge, <strong>let us know via  [our contact form](https://www.a11yproject.com/contact/) and we’ll match it</strong>.
+When you have made a pledge, <strong>let us know by [opening an issue on our GitHub repository](https://github.com/a11yproject/a11yproject.com/issues/new/choose) and we’ll match it</strong>.
 
 A [maintainer](https://www.a11yproject.com/team/#maintainers) will reply via email to confirm we matched the amount you pledged. If you want, the A11Y Project will also add your name and contact information to this post listing you as a supporter.
 
@@ -68,7 +68,7 @@ We understand that money is tight for many communities and companies right now. 
 Thank you for considering this initiative, and for your generosity.
 
 <p class="c-contribute__cta">
-	Contact us to <a href="{{ '/contact/' | url }}">tell us about your pledge</a>.
+	To tell us about your pledge, <a href="https://github.com/a11yproject/a11yproject.com/issues/new/choose">open an issue on our GitHub repository</a>.
 </p>
 
 ## Thank you
